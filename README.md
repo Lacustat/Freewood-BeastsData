@@ -1,61 +1,56 @@
-# Freewood-BeastsData
+# Freewood BeastsData
 
-**Deutsch & English · German & English.** Autor · Author: Lacustat. Version 0.2.0 · Interface 16001 (World of Warcraft: Forever).
+**English · Deutsch** — Author: Lacustat · Version 0.2.0 · Interface 16001 (World of Warcraft: Forever)
 
-## Inhalt · Contents
-- [Deutsch](#deutsch)
+## Contents · Inhalt
 - [English](#english)
-
-## Deutsch
-
-### Was ist das?
-Startdaten für das Freewood-Wildtier-Archiv: rund 380 Tiere (aus dem Addon Tamed von moody, MIT-Lizenz) und alle Jäger-Fähigkeiten mit allen Rängen und den Tieren, die sie lehren (aus Petopia Forever). Reine Daten, kein eigener Reiter.
-
-### Funktionen
-- Wird von Freewood-Beasts automatisch geladen, wenn der Ordner vorhanden ist.
-- Eigene Beobachtungen gehen immer vor.
-
-### Abhängigkeiten
-- Benötigt: –
-- Optional: Freewood-Beasts (lädt die Daten)
-
-### Befehle
-Keine eigenen Befehle.
-
-### Installation
-Den Ordner `Freewood-BeastsData` nach `World of Warcraft\_forever_\Interface\AddOns\` kopieren. Neue Dateien lädt das Spiel erst nach einem kompletten Neustart; ein `/reload` genügt nur, wenn sich bestehende Dateien geändert haben. Fehler sichtbar machen: `/console scriptErrors 1`, danach `/reload`.
-
-### Hinweise
-
-- Quelle und Lizenz: `LICENSE-Tamed.txt` und `NOTICE.txt`.
-
-### Lizenz
-GPL-3.0, siehe `LICENSE`.
+  - [What is Freewood BeastsData?](#what-is-freewood-beastsdata)
+  - [Features](#features)
+  - [Requirements and installation](#requirements-and-installation)
+  - [Credits](#credits)
+- [Deutsch](#deutsch)
+  - [Was ist Freewood BeastsData?](#was-ist-freewood-beastsdata)
+  - [Funktionen](#funktionen)
+  - [Voraussetzungen und Installation](#voraussetzungen-und-installation)
+  - [Quellen](#quellen)
+- [Changelog · Änderungen](CHANGELOG.md)
 
 ---
 
 ## English
 
-### What is it?
-Starter data for the Freewood beast archive: about 380 beasts (from the addon Tamed by moody, MIT license) and all hunter pet abilities with every rank and the beasts that teach them (from Petopia Forever). Pure data, no tab of its own.
+### What is Freewood BeastsData?
+Starter data for the Freewood beast archive: about 380 tameable beasts and all hunter pet abilities with every rank and the beasts that teach them. Pure data, no window of its own.
 
 ### Features
-- Loaded by Freewood-Beasts automatically when the folder is present.
+- Loaded by Freewood Beasts automatically when the folder is present.
+- Makes the ability and rank filter of Freewood Beasts complete from the start.
 - Your own observations always win.
 
-### Dependencies
-- Required: –
-- Optional: Freewood-Beasts (lädt die Daten)
+### Requirements and installation
+- Used by: **Freewood Beasts**.
+- Copy the folder `Freewood-BeastsData` into `World of Warcraft\_forever_\Interface\AddOns\`. Full game restart for new files.
 
-### Commands
-No commands of its own.
+### Credits
+- Beasts from the addon Tamed by moody (MIT licence), abilities and ranks from Petopia Forever (wow-petopia.com). See `LICENSE-Tamed.txt` and `NOTICE.txt`.
+- Licence of this addon: GPL-3.0.
 
-### Installation
-Copy the folder `Freewood-BeastsData` to `World of Warcraft\_forever_\Interface\AddOns\`. New files only load after a full game restart; a `/reload` is enough only when existing files changed. To see errors: `/console scriptErrors 1`, then `/reload`.
+---
 
-### Notes
+## Deutsch
 
-- Source and license: `LICENSE-Tamed.txt` and `NOTICE.txt`.
+### Was ist Freewood BeastsData?
+Startdaten für das Freewood-Wildtierarchiv: rund 380 zähmbare Wildtiere und alle Begleiterfähigkeiten der Jäger mit jedem Rang und den Tieren, die ihn beibringen. Reine Daten, kein eigenes Fenster.
 
-### License
-GPL-3.0, see `LICENSE`.
+### Funktionen
+- Freewood Beasts lädt die Daten automatisch, wenn der Ordner vorhanden ist.
+- Macht den Fähigkeiten- und Rangfilter von Freewood Beasts von Anfang an vollständig.
+- Eigene Beobachtungen haben immer Vorrang.
+
+### Voraussetzungen und Installation
+- Genutzt von: **Freewood Beasts**.
+- Den Ordner `Freewood-BeastsData` nach `World of Warcraft\_forever_\Interface\AddOns\` kopieren. Bei neuen Dateien das Spiel komplett neu starten.
+
+### Quellen
+- Wildtiere aus dem Addon Tamed von moody (MIT-Lizenz), Fähigkeiten und Ränge von Petopia Forever (wow-petopia.com). Siehe `LICENSE-Tamed.txt` und `NOTICE.txt`.
+- Lizenz dieses Addons: GPL-3.0.
