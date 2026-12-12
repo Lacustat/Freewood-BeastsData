@@ -5,6 +5,7 @@
 ## Author: Lacustat (Daten: moody / Tamed)
 ## Version: 0.2.0
 ## IconTexture: Interface\Icons\Ability_Hunter_BeastTaming
+## X-Curse-Project-ID: 1783314
 ## X-Wago-ID: ZKbqpR61
 
 Data.lua
