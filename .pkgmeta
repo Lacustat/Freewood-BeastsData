@@ -1,0 +1,4 @@
+package-as: Freewood-BeastsData
+
+ignore:
+  - CHANGELOG.md
